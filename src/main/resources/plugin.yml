@@ -1,0 +1,20 @@
+name: SmartAntiCheat
+version: 1.0.0
+main: com.smartanticheat.SmartAntiCheatPlugin
+api-version: '26.2'
+softdepend: [floodgate]
+commands:
+  smartanticheat:
+    description: Manage SmartAntiCheat alerts and config
+    aliases: [sac]
+    usage: /smartanticheat <alerts|reload|vl <player>>
+permissions:
+  smartanticheat.admin:
+    description: Manage SmartAntiCheat
+    default: op
+  smartanticheat.alerts:
+    description: Receive cheat detection alerts
+    default: op
+  smartanticheat.bypass:
+    description: Bypass all anti-cheat checks
+    default: false
